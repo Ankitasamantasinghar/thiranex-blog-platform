@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thiranex Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Thiranex Blog</h1>
+
+    <div id="auth-section">
+      <input id="username" placeholder="Username">
+      <input id="password" type="password" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <button onclick="login()">Login</button>
+      <button onclick="logout()" id="logout-btn" style="display:none">Logout</button>
+    </div>
+
+    <div id="create-post" style="display:none">
+      <h3>Create Post</h3>
+      <input id="post-title" placeholder="Title">
+      <textarea id="post-content" placeholder="Write your post..."></textarea>
+      <button onclick="createPost()">Post</button>
+    </div>
+
+    <div id="posts"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
